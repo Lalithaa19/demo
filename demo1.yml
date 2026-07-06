@@ -1,3 +1,0 @@
-- name: Print Hello World
-  debug: 
-    msg: "HELLO! this is lalith"
