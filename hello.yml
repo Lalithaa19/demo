@@ -1,0 +1,9 @@
+---
+- name: Demo playbook
+  hosts: all
+  gather_facts: yes
+
+  tasks:
+    - name: Print Hello
+      debug:
+        msg: "Hello From Ansible!"
